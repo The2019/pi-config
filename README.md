@@ -10,7 +10,7 @@ My setup for [pi](https://github.com/earendil-works/pi) coding agent.
 ## Install
 
 ```sh
-git clone <this-repo> && cd pi && ./install.sh
+git clone The2019/pi-config && cd pi && ./install.sh
 ```
 
 Secrets (`auth.json`), sessions, model cache, and bundled binaries are not tracked.
