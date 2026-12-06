@@ -1,0 +1,6 @@
+# Never commit secrets / local state
+auth.json
+models-store.json
+sessions/
+bin/
+.DS_Store
